@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanush | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-main: #c9d1d9;
+            --text-heading: #ffffff;
+            --accent: #58a6ff;
+            --border: #30363d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* Header / Hero */
+        header {
+            text-align: center;
+            padding: 4rem 0 3rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: var(--text-heading);
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #8b949e;
+            max-width: 600px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .links a {
+            display: inline-block;
+            color: var(--text-heading);
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 0.5rem 1.2rem;
+            margin: 0.3rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: border-color 0.2s, background-color 0.2s;
+        }
+
+        .links a:hover {
+            border-color: var(--accent);
+            background-color: #1f242c;
+        }
+
+        /* Sections */
+        section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h2 {
+            color: var(--text-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+        }
+
+        .skill-tag {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+        }
+
+        .project-card h3 {
+            color: var(--accent);
+            margin-bottom: 0.6rem;
+        }
+
+        .project-card p {
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .project-links a {
+            color: var(--text-heading);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-right: 1rem;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header>
+            <h1>Hi, I'm Tanush 👋</h1>
+            <p>Developer & Tech Enthusiast building clean, practical software solutions.</p>
+            <div class="links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="mailto:tanush@example.com">Email Me</a>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Tanush. I enjoy solving problems through code, learning new technologies, and building projects from scratch. Currently focused on sharpening my development skills and contributing to open-source projects.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills & Tools</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML & CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">SQL</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div>
+                        <h3>Project One</h3>
+                        <p>A brief description of what this project does, the problem it solves, and the tech stack used.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">Source Code</a>
+                        <a href="#" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div>
+                        <h3>Project Two</h3>
+                        <p>Another cool application or script you built. Replace this text with your actual project details.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">Source Code</a>
+                        <a href="#" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div>
+                        <h3>Project Three</h3>
+                        <p>A third highlight from your repositories. Keep descriptions concise and focused on impact.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">Source Code</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Tanush. Built and hosted on GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
